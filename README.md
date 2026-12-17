@@ -9,7 +9,7 @@ To initialize the chip, start off by installing an app with the capability to us
 
 # BOM
 You can check the BOM (Bill of materials) [here](production/bom.csv).
-It costs around 15$ without shipping.
+It costs around 15$ without shipping from JLCPCB.
 
 ![Schema design](images/Schema.png)
 ![PCB Design](images/PCB.png)
